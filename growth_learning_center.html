@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مركز النمو والتعلّم الواعي | Conscious Growth & Learning Center</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Cairo', sans-serif; }
+    .en { font-family: 'Poppins', sans-serif; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Header -->
+  <header class="bg-slate-800 text-white py-4 px-6 flex justify-between items-center">
+    <h1 id="title" class="text-xl font-bold">مركز النمو والتعلّم الواعي</h1>
+    <button id="langBtn" class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-1 rounded-md text-sm">English</button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="text-center py-16 px-4 bg-gradient-to-b from-slate-100 to-gray-50">
+    <h2 id="heroTitle" class="text-3xl font-bold mb-4">نحو تعليم يدمج الفكر، النفس، والقيم في عملية التعلّم</h2>
+    <p id="heroSubtitle" class="text-lg text-gray-600 max-w-2xl mx-auto">نعلّم الإنسان قبل أن نعلّمه المادة. ننمّي الوعي، لأن النمو الحقيقي يبدأ من الداخل.</p>
+  </section>
+
+  <!-- Services -->
+  <section class="py-12 px-6 max-w-5xl mx-auto">
+    <h3 id="servicesTitle" class="text-2xl font-semibold mb-8 text-center">الخدمات التعليمية</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white shadow-md rounded-xl p-6">
+        <h4 id="srv1" class="font-bold text-lg mb-2">جلسات تعليم فردية وجماعية</h4>
+        <p id="srv1d" class="text-gray-600 text-sm">برامج أكاديمية مخصصة تعزّز الفهم وتنمّي مهارات التفكير والتحليل.</p>
+      </div>
+      <div class="bg-white shadow-md rounded-xl p-6">
+        <h4 id="srv2" class="font-bold text-lg mb-2">جلسات استشارية تربوية</h4>
+        <p id="srv2d" class="text-gray-600 text-sm">دعم وتوجيه للأهالي في التعامل مع التحديات التعليمية والسلوكية.</p>
+      </div>
+      <div class="bg-white shadow-md rounded-xl p-6">
+        <h4 id="srv3" class="font-bold text-lg mb-2">برامج تطوير ذاتي</h4>
+        <p id="srv3d" class="text-gray-600 text-sm">ورش عمل لبناء الثقة، الوعي، والتنظيم الذاتي للأطفال والمراهقين.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy -->
+  <section class="py-12 px-6 bg-slate-100">
+    <h3 id="philosophyTitle" class="text-2xl font-semibold mb-6 text-center">الفلسفة التربوية والنفسية</h3>
+    <p id="philosophyText" class="max-w-3xl mx-auto text-center text-gray-700 leading-relaxed">
+      نؤمن بأن التعليم الفعّال لا ينفصل عن التربية والوعي. نسعى إلى بناء طالب متكامل العقل والنفس والسلوك، قادر على الفهم والتفاعل والنمو الذاتي.
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section class="py-12 px-6 text-center">
+    <h3 id="contactTitle" class="text-2xl font-semibold mb-4">التواصل والحجز</h3>
+    <p id="contactText" class="text-gray-600 mb-6">تواصل معنا لحجز جلسة أو لمعرفة المزيد عن برامج المركز.</p>
+    <a href="https://wa.me/" target="_blank" id="contactBtn" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg">تواصل عبر واتساب</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-800 text-gray-300 text-center py-4 text-sm">
+    <p id="footerText">© 2025 مركز النمو والتعلّم الواعي. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <!-- JS Language Switcher -->
+  <script>
+    const langBtn = document.getElementById('langBtn');
+    let currentLang = 'ar';
+
+    const text = {
+      en: {
+        title: 'Conscious Growth & Learning Center',
+        heroTitle: 'Education that integrates mind, self, and values.',
+        heroSubtitle: 'We teach the human before the subject. True growth begins within.',
+        servicesTitle: 'Our Services',
+        srv1: 'Individual & Group Lessons',
+        srv1d: 'Tailored academic sessions enhancing understanding and critical thinking.',
+        srv2: 'Parent Coaching Sessions',
+        srv2d: 'Guidance for parents on educational and behavioral challenges.',
+        srv3: 'Self-Development Programs',
+        srv3d: 'Workshops to build confidence, awareness, and self-organization.',
+        philosophyTitle: 'Our Educational & Psychological Philosophy',
+        philosophyText: 'We believe effective education unites awareness, psychology, and growth. We nurture learners who think, feel, and evolve consciously.',
+        contactTitle: 'Contact & Booking',
+        contactText: 'Reach out to book a session or learn more about our programs.',
+        contactBtn: 'Contact via WhatsApp',
+        footerText: '© 2025 Conscious Growth & Learning Center. All rights reserved.',
+        lang: 'العربية',
+        dir: 'ltr'
+      },
+      ar: {
+        title: 'مركز النمو والتعلّم الواعي',
+        heroTitle: 'نحو تعليم يدمج الفكر، النفس، والقيم في عملية التعلّم',
+        heroSubtitle: 'نعلّم الإنسان قبل أن نعلّمه المادة. ننمّي الوعي، لأن النمو الحقيقي يبدأ من الداخل.',
+        servicesTitle: 'الخدمات التعليمية',
+        srv1: 'جلسات تعليم فردية وجماعية',
+        srv1d: 'برامج أكاديمية مخصصة تعزّز الفهم وتنمّي مهارات التفكير والتحليل.',
+        srv2: 'جلسات استشارية تربوية',
+        srv2d: 'دعم وتوجيه للأهالي في التعامل مع التحديات التعليمية والسلوكية.',
+        srv3: 'برامج تطوير ذاتي',
+        srv3d: 'ورش عمل لبناء الثقة، الوعي، والتنظيم الذاتي للأطفال والمراهقين.',
+        philosophyTitle: 'الفلسفة التربوية والنفسية',
+        philosophyText: 'نؤمن بأن التعليم الفعّال لا ينفصل عن التربية والوعي. نسعى إلى بناء طالب متكامل العقل والنفس والسلوك، قادر على الفهم والتفاعل والنمو الذاتي.',
+        contactTitle: 'التواصل والحجز',
+        contactText: 'تواصل معنا لحجز جلسة أو لمعرفة المزيد عن برامج المركز.',
+        contactBtn: 'تواصل عبر واتساب',
+        footerText: '© 2025 مركز النمو والتعلّم الواعي. جميع الحقوق محفوظة.',
+        lang: 'English',
+        dir: 'rtl'
+      }
+    };
+
+    langBtn.addEventListener('click', () => {
+      currentLang = currentLang === 'ar' ? 'en' : 'ar';
+      document.body.dir = text[currentLang].dir;
+      for (const key in text[currentLang]) {
+        const el = document.getElementById(key);
+        if (el) el.textContent = text[currentLang][key];
+      }
+    });
+  </script>
+</body>
+</html>
